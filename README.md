@@ -6,7 +6,8 @@ Técnico, University of Edinburgh, Unbabel, Sorbonne Université and others) wit
 makers publish the weights as safetensors only, no GGUF. This repository converts the official weights, unchanged, into
 the GGUF file format Ollama runs, for each model in two sizes: Q8_0 (closest to the original; 9.7 GB for the 9B, 24.1 GB
 for the 22B) and Q4_K_M (for smaller graphics cards; 5.6 GB and 13.7 GB). It also holds the tests and their results.
-Build it yourself (see Build).
+Build it yourself (see Build). The text for their pages on ollama.com is in `ollama-page.md` (9B) and
+`ollama-page-22b.md` (22B).
 
 Unofficial: not affiliated with or endorsed by the EuroLLM team. Model and scripts are Apache 2.0. Built and tested on
 2026-12-17 on Ubuntu 24.04, an NVIDIA RTX 3090 (24 GB) and Ollama 0.40.11, with flash attention on and the KV cache at
