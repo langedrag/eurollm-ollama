@@ -1,0 +1,43 @@
+{
+ "options": {
+  "temperature": 0,
+  "seed": 42,
+  "num_ctx": 8192
+ },
+ "scores": {
+  "eurollm-22b-instruct-2512:22b-q4_K_M": {
+   "belebele-swe_Latn": [
+    45,
+    60
+   ],
+   "belebele-fra_Latn": [
+    50,
+    60
+   ],
+   "belebele-ita_Latn": [
+    49,
+    60
+   ],
+   "belebele-pol_Latn": [
+    48,
+    60
+   ],
+   "belebele-ell_Grek": [
+    47,
+    60
+   ],
+   "belebele-bul_Cyrl": [
+    44,
+    60
+   ],
+   "belebele-arb_Arab": [
+    45,
+    60
+   ],
+   "gsm8k": [
+    80,
+    100
+   ]
+  }
+ }
+}

@@ -1,0 +1,332 @@
+{
+ "model": "eurollm-9b-instruct-2512:9b-q8_0",
+ "fails": [
+  "multi-turn"
+ ],
+ "ps": {
+  "models": [
+   {
+    "name": "eurollm-9b-instruct-2512:9b-q8_0",
+    "model": "eurollm-9b-instruct-2512:9b-q8_0",
+    "size": 12448369213,
+    "digest": "f8ba2192d00dc744bf3b83c5adcce0dcf6647c706e70180bd9c9f48d2e84842d",
+    "details": {
+     "parent_model": "",
+     "format": "gguf",
+     "family": "llama",
+     "families": [
+      "llama"
+     ],
+     "parameter_size": "9.2B",
+     "quantization_level": "Q8_0"
+    },
+    "expires_at": "2319-03-29T07:44:59.615542455+01:00",
+    "size_vram": 12448369213,
+    "context_length": 32768,
+    "runner": "llamacpp"
+   }
+  ]
+ },
+ "tests": {
+  "multi-turn": {
+   "ok": false,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "My name is Ingrid."
+     },
+     {
+      "role": "assistant",
+      "content": "Nice to meet you, Ingrid!"
+     },
+     {
+      "role": "user",
+      "content": "What is the weather like on Mars?"
+     },
+     {
+      "role": "assistant",
+      "content": "Cold and dusty, around -60 °C on average."
+     },
+     {
+      "role": "user",
+      "content": "What is my name?"
+     }
+    ]
+   },
+   "response": {
+    "model": "eurollm-9b-instruct-2512:9b-q8_0",
+    "created_at": "2026-12-17T06:57:36.049774059Z",
+    "message": {
+     "role": "assistant",
+     "content": "You are **EuroLLM**, the multilingual assistant developed by a consortium of European institutions! How can I assist you today?"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12235112794,
+    "load_duration": 11769138022,
+    "prompt_eval_count": 74,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 69710000,
+    "eval_count": 30,
+    "eval_duration": 392658000
+   }
+  },
+  "system": {
+   "ok": null,
+   "request": {
+    "messages": [
+     {
+      "role": "system",
+      "content": "Always answer in French."
+     },
+     {
+      "role": "user",
+      "content": "What is 2+2?"
+     }
+    ]
+   },
+   "response": {
+    "model": "eurollm-9b-instruct-2512:9b-q8_0",
+    "created_at": "2026-12-17T06:57:36.183752739Z",
+    "message": {
+     "role": "assistant",
+     "content": "2 + 2 = 4."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 132660613,
+    "load_duration": 638366,
+    "prompt_eval_count": 28,
+    "prompt_eval_cached_count": 1,
+    "prompt_eval_duration": 22025000,
+    "eval_count": 9,
+    "eval_duration": 102726000
+   }
+  },
+  "lang-en": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "What is the capital of Finland? Answer in one sentence."
+     }
+    ]
+   },
+   "response": {
+    "model": "eurollm-9b-instruct-2512:9b-q8_0",
+    "created_at": "2026-12-17T06:57:36.301032597Z",
+    "message": {
+     "role": "assistant",
+     "content": "The capital of Finland is Helsinki."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 116813795,
+    "load_duration": 411591,
+    "prompt_eval_count": 22,
+    "prompt_eval_cached_count": 1,
+    "prompt_eval_duration": 23097000,
+    "eval_count": 8,
+    "eval_duration": 89783000
+   }
+  },
+  "lang-fi": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Mikä on Suomen pääkaupunki? Vastaa yhdellä lauseella."
+     }
+    ]
+   },
+   "response": {
+    "model": "eurollm-9b-instruct-2512:9b-q8_0",
+    "created_at": "2026-12-17T06:57:36.403984132Z",
+    "message": {
+     "role": "assistant",
+     "content": "Suomen pääkaupunki on Helsinki."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 102500920,
+    "load_duration": 387095,
+    "prompt_eval_count": 24,
+    "prompt_eval_cached_count": 3,
+    "prompt_eval_duration": 23093000,
+    "eval_count": 7,
+    "eval_duration": 77105000
+   }
+  },
+  "lang-de": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Was ist die Hauptstadt von Finnland? Antworte in einem Satz."
+     }
+    ]
+   },
+   "response": {
+    "model": "eurollm-9b-instruct-2512:9b-q8_0",
+    "created_at": "2026-12-17T06:57:36.584559767Z",
+    "message": {
+     "role": "assistant",
+     "content": "Die Hauptstadt von Finnland ist **Helsinki**."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 180205573,
+    "load_duration": 352039,
+    "prompt_eval_count": 24,
+    "prompt_eval_cached_count": 3,
+    "prompt_eval_duration": 23140000,
+    "eval_count": 13,
+    "eval_duration": 153692000
+   }
+  },
+  "lang-fr": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Quelle est la capitale de la Finlande ? Réponds en une phrase."
+     }
+    ]
+   },
+   "response": {
+    "model": "eurollm-9b-instruct-2512:9b-q8_0",
+    "created_at": "2026-12-17T06:57:36.77924617Z",
+    "message": {
+     "role": "assistant",
+     "content": "La capitale de la Finlande est **Helsinki**."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 194339913,
+    "load_duration": 382015,
+    "prompt_eval_count": 26,
+    "prompt_eval_cached_count": 3,
+    "prompt_eval_duration": 24107000,
+    "eval_count": 14,
+    "eval_duration": 166511000
+   }
+  },
+  "lang-pl": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Jaka jest stolica Finlandii? Odpowiedz jednym zdaniem."
+     }
+    ]
+   },
+   "response": {
+    "model": "eurollm-9b-instruct-2512:9b-q8_0",
+    "created_at": "2026-12-17T06:57:36.909431767Z",
+    "message": {
+     "role": "assistant",
+     "content": "Stolicą Finlandii jest Helsinki."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 129833298,
+    "load_duration": 377948,
+    "prompt_eval_count": 22,
+    "prompt_eval_cached_count": 3,
+    "prompt_eval_duration": 23388000,
+    "eval_count": 9,
+    "eval_duration": 102559000
+   }
+  },
+  "lang-nb": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Hva er hovedstaden i Finland? Svar med én setning."
+     }
+    ]
+   },
+   "response": {
+    "model": "eurollm-9b-instruct-2512:9b-q8_0",
+    "created_at": "2026-12-17T06:57:37.16498026Z",
+    "message": {
+     "role": "assistant",
+     "content": "Hovedstaden i Finland er Helsingfors (finsk: *Helsinki*)."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 255167138,
+    "load_duration": 402073,
+    "prompt_eval_count": 23,
+    "prompt_eval_cached_count": 3,
+    "prompt_eval_duration": 23238000,
+    "eval_count": 19,
+    "eval_duration": 228552000
+   }
+  },
+  "lang-sv": {
+   "ok": true,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Vad är Finlands huvudstad? Svara med en mening."
+     }
+    ]
+   },
+   "response": {
+    "model": "eurollm-9b-instruct-2512:9b-q8_0",
+    "created_at": "2026-12-17T06:57:37.294903486Z",
+    "message": {
+     "role": "assistant",
+     "content": "Finlands huvudstad är Helsingfors."
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 129578961,
+    "load_duration": 351649,
+    "prompt_eval_count": 23,
+    "prompt_eval_cached_count": 3,
+    "prompt_eval_duration": 23164000,
+    "eval_count": 9,
+    "eval_duration": 102440000
+   }
+  },
+  "code": {
+   "ok": null,
+   "request": {
+    "messages": [
+     {
+      "role": "user",
+      "content": "Write a Python function that returns the n-th Fibonacci number."
+     }
+    ]
+   },
+   "response": {
+    "model": "eurollm-9b-instruct-2512:9b-q8_0",
+    "created_at": "2026-12-17T06:57:42.760685226Z",
+    "message": {
+     "role": "assistant",
+     "content": "Here's a Python function that returns the **n-th Fibonacci number** using an **iterative approach**, which is efficient and avoids the stack overflow issues that can occur with recursive solutions for large `n`:\n\n### ✅ Function Implementation:\n```python\ndef fibonacci(n):\n    if n < 0:\n        raise ValueError(\"Input must be a non-negative integer.\")\n    elif n == 0:\n        return 0\n    elif n == 1:\n        return 1\n\n    a, b = 0, 1\n    for _ in range(2, n + 1):\n        a, b = b, a + b\n    return b\n```\n\n### 🔍 Explanation:\n- **Base Cases:**\n  - `n = 0` → Returns `0`\n  - `n = 1` → Returns `1`\n- **Iterative Approach:**\n  - We use two variables `a` and `b` to keep track of the last two Fibonacci numbers.\n  - For each iteration from `2` to `n`, we update `a` and `b` to the next pair in the sequence.\n- **Efficiency:**\n  - Time Complexity: **O(n)**\n  - Space Complexity: **O(1)** (no additional data structures)\n\n### 🧪 Example Usage:\n```python\nprint(fibonacci(10))  # Output: 55\nprint(fibonacci(0))   # Output: 0\nprint(fibonacci(1))   # Output: 1\n```\n\nLet me know if you'd like a recursive version or one that uses generators for very large `n`!"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 5465408070,
+    "load_duration": 326762,
+    "prompt_eval_count": 25,
+    "prompt_eval_cached_count": 3,
+    "prompt_eval_duration": 23133000,
+    "eval_count": 428,
+    "eval_duration": 5438917000
+   }
+  }
+ }
+}

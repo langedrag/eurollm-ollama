@@ -1,0 +1,6 @@
+0da6d0b0573181a772de71157935c28493b8a6cedd2471f8b6bb236beed1f7ed  eurollm-9b-instruct-2512-bf16.gguf
+3a1825d717aa7274be2b96150eddb0d8442ae27081070379d3c6b262d7d8b1a0  eurollm-9b-instruct-2512-Q4_K_M.gguf
+f9ce318b28c1e330d0b2f0d5f9aebeee0a50c2a0a007c796a57d41d8a9dd46b6  eurollm-9b-instruct-2512-Q8_0.gguf
+-rw-rw-r-- 1 claude claude 18308422208 Dec 17 04:21 eurollm-9b-instruct-2512-bf16.gguf
+-rw-rw-r-- 1 claude claude  5582838336 Dec 17 04:23 eurollm-9b-instruct-2512-Q4_K_M.gguf
+-rw-rw-r-- 1 claude claude  9728449088 Dec 17 04:26 eurollm-9b-instruct-2512-Q8_0.gguf

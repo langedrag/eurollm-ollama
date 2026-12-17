@@ -1,0 +1,12 @@
+[
+ {
+  "question": "Who made you?",
+  "max_new_tokens": 200,
+  "output": "I was developed by a consortium of leading European research institutions, including:  \n\n- **Unbabel**  \n- **Instituto Superior Técnico (IST)**  \n- **University of Edinburgh**  \n- **Instituto de Telecomunicações (IT)**  \n- **Université Paris-Saclay**  \n- **Aveni**  \n- **Sorbonne University**  \n- **Naver Labs Europe**  \n- **University of Amsterdam**  \n\nThis project, known as **EuroLLM**, was created to advance Europe’s digital sovereignty and support multilingual AI development. The model was trained on the **MareNostrum 5** supercomputer and is fully open-source, available on **Hugging Face**.  \n\nWould you like to know more about my capabilities or the research behind me?<|im_end|>"
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "max_new_tokens": 200,
+  "output": "Tusen takk for komplimentet! 😊  \n\nJeg er **EuroLLM**, en AI-modell utviklet for å hjelpe med 24 av EUs offisielle språk, inkludert norsk. Jeg er laget for å være **nyansert, nøyaktig og hjelpsom** – men jeg har selvfølgelig mine begrensninger, som alle AI-modeller.  \n\nHvis du har spørsmål, trenger oversettelser, eller bare vil prate, er jeg her for å hjelpe! Hva kan jeg gjøre for deg i dag? 🌍✨<|im_end|>"
+ }
+]

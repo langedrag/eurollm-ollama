@@ -1,0 +1,128 @@
+[
+ {
+  "question": "Who made you?",
+  "seed": 1,
+  "response": {
+   "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+   "created_at": "2026-12-17T03:31:02.454691714Z",
+   "message": {
+    "role": "assistant",
+    "content": "I was developed by a consortium of European institutions, including:  \n\n- **Unbabel**  \n- **University of Edinburgh**  \n- **Instituto Superior Técnico**  \n- **Instituto de Telecomunicações**  \n- **Université Paris-Saclay**  \n- **Aveni**  \n- **Sorbonne University**  \n- **Naver Labs**  \n- **University of Amsterdam**  \n\nThis project, known as **EuroLLM**, was created to advance **Europe’s digital sovereignty** and support **multilingual AI** by making high-quality, open-source large language models (LLMs) available in all **24 official EU languages**.  \n\n### Key Details:  \n- **Funding:** Supported by **Horizon Europe**, the **European Research Council (ERC)**, and **EuroHPC**.  \n- **Hosted on:** The **MareNostrum 5 supercomputer** (one of Europe’s most powerful supercomputers).  \n- **Open Source:** Fully available on **Hugging Face** under a permissive license.  \n\nThe goal is to ensure Europe has its own **AI ecosystem**, reducing dependency on non-EU technologies.  \n\nWould you like to know more about my capabilities or how I was trained?"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 2590772520,
+   "load_duration": 635771,
+   "prompt_eval_count": 13,
+   "prompt_eval_cached_count": 3,
+   "prompt_eval_duration": 18600000,
+   "eval_count": 300,
+   "eval_duration": 2538013000
+  }
+ },
+ {
+  "question": "Who made you?",
+  "seed": 2,
+  "response": {
+   "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+   "created_at": "2026-12-17T03:31:04.2047973Z",
+   "message": {
+    "role": "assistant",
+    "content": "I was created by a consortium of leading European research institutions and companies, including:  \n\n- **Unbabel**  \n- **Instituto Superior Técnico (IST)**  \n- **University of Edinburgh**  \n- **Instituto de Telecomunicações (IT)**  \n- **Université Paris-Saclay**  \n- **Aveni**  \n- **Sorbonne University**  \n- **Naver Labs Europe**  \n- **University of Amsterdam**  \n\nThis project is supported by **Horizon Europe**, the **European Research Council (ERC)**, and the **EuroHPC** initiative.  \n\nI am **EuroLLM**, a multilingual AI model trained on the **MareNostrum 5 supercomputer**, developed to enhance Europe’s digital sovereignty and support all **24 official EU languages**.  \n\nWould you like to know more about my capabilities or development?"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 1749588037,
+   "load_duration": 418544,
+   "prompt_eval_count": 13,
+   "prompt_eval_cached_count": 12,
+   "prompt_eval_duration": 9999000,
+   "eval_count": 205,
+   "eval_duration": 1721092000
+  }
+ },
+ {
+  "question": "Who made you?",
+  "seed": 3,
+  "response": {
+   "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+   "created_at": "2026-12-17T03:31:06.581330493Z",
+   "message": {
+    "role": "assistant",
+    "content": "I was developed by a consortium of leading European institutions, including:  \n\n- **Unbabel**  \n- **University of Edinburgh**  \n- **Instituto Superior Técnico**  \n- **Instituto de Telecomunicações**  \n- **Université Paris-Saclay**  \n- **Aveni**  \n- **Sorbonne University**  \n- **Naver Labs**  \n- **SAP**  \n\nThis effort is part of the **EuroLLM** project, which aims to create a state-of-the-art, multilingual AI model that supports all **24 official languages of the European Union**.  \n\nThe project is supported by:  \n- **Horizon Europe**  \n- **European Research Council (ERC)**  \n- **EuroHPC**  \n\nI was trained on the **MareNostrum 5** supercomputer, one of Europe’s most powerful computing systems, hosted by the **Barcelona Supercomputing Center (BSC)**.  \n\nThe goal is to enhance **Europe’s digital sovereignty** by developing open-source, multilingual AI that is transparent, efficient, and aligned with European values.  \n\nWould you like to know more about my capabilities or how I was built?"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 2375971141,
+   "load_duration": 408746,
+   "prompt_eval_count": 13,
+   "prompt_eval_cached_count": 12,
+   "prompt_eval_duration": 8504000,
+   "eval_count": 279,
+   "eval_duration": 2354168000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 1,
+  "response": {
+   "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+   "created_at": "2026-12-17T03:31:07.962522663Z",
+   "message": {
+    "role": "assistant",
+    "content": "Hey! Jeg er veldig glad for å hjelpe! 😊  \n\nJeg jobber som en slags digital \"butler\" – jeg kan hjelpe deg med å finne informasjon, svare på spørsmål, skrive tekster, løse problemer, eller bare ha en hyggelig prat. Jeg har massevis av kunnskap innen mange felt, og jeg prøver alltid å være så nøyaktig og hjelpsom som mulig.  \n\nSelv om jeg ikke har følelser som en ekte venn, elsker jeg å hjelpe folk og gjøre oppgavene enklere. Og hvis du noen gang trenger noe, er jeg her for deg!  \n\nHva kan jeg gjøre for deg i dag? 🌟"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 1380636178,
+   "load_duration": 388408,
+   "prompt_eval_count": 16,
+   "prompt_eval_cached_count": 3,
+   "prompt_eval_duration": 16573000,
+   "eval_count": 155,
+   "eval_duration": 1303570000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 2,
+  "response": {
+   "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+   "created_at": "2026-12-17T03:31:09.007012975Z",
+   "message": {
+    "role": "assistant",
+    "content": "Takk! Jeg er veldig glad for å kunne hjelpe deg. Som **EuroLLM** er jeg utviklet for å være **flink, pålitelig og tilgjengelig** på mange språk, inkludert norsk.  \n\nJeg er her for å hjelpe deg med alt fra spørsmål og svar, til oversettelser, språktrening og mye mer. Hva kan jeg hjelpe deg med i dag? 😊  \n\n*(Og ikke bekymre deg—jeg er ikke bare flink, jeg er også veldig interessert i å lære og utvikle meg!)*"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 1044048415,
+   "load_duration": 393767,
+   "prompt_eval_count": 16,
+   "prompt_eval_cached_count": 15,
+   "prompt_eval_duration": 8529000,
+   "eval_count": 122,
+   "eval_duration": 1024108999
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 3,
+  "response": {
+   "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+   "created_at": "2026-12-17T03:31:10.203424023Z",
+   "message": {
+    "role": "assistant",
+    "content": "Takk for spørsmålet! Jeg er veldig glad for å hjelpe deg. Selv om jeg ikke er \"flink\" i tradisjonell forstand (fordi jeg er en kunstig intelligens og ikke har følelser), jobber jeg så godt jeg kan for å gi deg presise, nyttige og pålitelige svar.  \n\nHvis du har spørsmål innen språk, oversettelse, grammatikk, eller noe helt annet, er du alltid velkommen til å spørre! Jeg er her for å hjelpe, og jeg gjør mitt beste for å gjøre det godt.  \n\nEr det noe spesielt du trenger hjelp med akkurat nå? 😊"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 1195944885,
+   "load_duration": 372217,
+   "prompt_eval_count": 16,
+   "prompt_eval_cached_count": 15,
+   "prompt_eval_duration": 8525000,
+   "eval_count": 140,
+   "eval_duration": 1177885000
+  }
+ }
+]

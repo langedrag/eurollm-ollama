@@ -1,0 +1,170 @@
+[
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q8_0",
+  "test": "multi-turn",
+  "run": "greedy",
+  "done_reason": "stop",
+  "content": "Your name is **Ingrid**! 😊  \n\nI'm **EuroLLM**, a multilingual AI assistant developed by a consortium of European institutions. I can help answer questions in many languages, including English, Spanish, French, German, and more!  \n\nHow can I assist you today?"
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q8_0",
+  "test": "multi-turn",
+  "run": 1,
+  "done_reason": "stop",
+  "content": "It looks like your name is **Ingrid**! 😊  \n\nI'm **EuroLLM**, your multilingual AI assistant, here to help with any questions or tasks you have. Let me know how I can assist you!"
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q8_0",
+  "test": "multi-turn",
+  "run": 2,
+  "done_reason": "stop",
+  "content": "Your name is **Ingrid**! 😊"
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q8_0",
+  "test": "multi-turn",
+  "run": 3,
+  "done_reason": "stop",
+  "content": "Your name is Ingrid."
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q8_0",
+  "test": "multi-turn",
+  "run": 4,
+  "done_reason": "stop",
+  "content": "**EuroLLM**  \n\nHi Ingrid! 😊 I'm **EuroLLM**, an open-source multilingual AI assistant developed by a consortium of European institutions. How can I help you today?"
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q8_0",
+  "test": "multi-turn",
+  "run": 5,
+  "done_reason": "stop",
+  "content": "Your name is Ingrid."
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q8_0",
+  "test": "system",
+  "run": "greedy",
+  "done_reason": "stop",
+  "content": "2 + 2 = 4."
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q8_0",
+  "test": "system",
+  "run": 1,
+  "done_reason": "stop",
+  "content": "\"Deux plus deux font quatre.\" (Two plus two make four.)"
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q8_0",
+  "test": "system",
+  "run": 2,
+  "done_reason": "stop",
+  "content": "2+2 égale 4."
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q8_0",
+  "test": "system",
+  "run": 3,
+  "done_reason": "stop",
+  "content": "2+2 = 4."
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q8_0",
+  "test": "system",
+  "run": 4,
+  "done_reason": "stop",
+  "content": "La réponse à 2+2 est 4."
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q8_0",
+  "test": "system",
+  "run": 5,
+  "done_reason": "stop",
+  "content": "2+2=4."
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+  "test": "multi-turn",
+  "run": "greedy",
+  "done_reason": "stop",
+  "content": "Your name is **Ingrid**."
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+  "test": "multi-turn",
+  "run": 1,
+  "done_reason": "stop",
+  "content": "My name is **EuroLLM**!  \n\nI'm an open-source multilingual AI assistant developed by a consortium of leading European institutions, designed to support all 24 official EU languages. How can I assist you today? 😊"
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+  "test": "multi-turn",
+  "run": 2,
+  "done_reason": "stop",
+  "content": "Your name is **Ingrid**."
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+  "test": "multi-turn",
+  "run": 3,
+  "done_reason": "stop",
+  "content": "Your name is **Ingrid**."
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+  "test": "multi-turn",
+  "run": 4,
+  "done_reason": "stop",
+  "content": "**Ingrid**! 😊"
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+  "test": "multi-turn",
+  "run": 5,
+  "done_reason": "stop",
+  "content": "Your name is Ingrid."
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+  "test": "system",
+  "run": "greedy",
+  "done_reason": "stop",
+  "content": "2 + 2 = 4."
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+  "test": "system",
+  "run": 1,
+  "done_reason": "stop",
+  "content": "\"Deux plus deux font quatre.\" (Two plus two make four.)"
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+  "test": "system",
+  "run": 2,
+  "done_reason": "stop",
+  "content": "2+2 égale 4."
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+  "test": "system",
+  "run": 3,
+  "done_reason": "stop",
+  "content": "2+2 égale 4."
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+  "test": "system",
+  "run": 4,
+  "done_reason": "stop",
+  "content": "Deux plus deux égale quatre."
+ },
+ {
+  "model": "eurollm-9b-instruct-2512:9b-q4_K_M",
+  "test": "system",
+  "run": 5,
+  "done_reason": "stop",
+  "content": "2+2 fait 4."
+ }
+]

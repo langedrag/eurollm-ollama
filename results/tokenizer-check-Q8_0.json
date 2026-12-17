@@ -1,0 +1,264 @@
+{
+ "texts": 43,
+ "mismatches": 0,
+ "results": [
+  {
+   "text": "Hello, world! How are you today?",
+   "ok": true,
+   "hf": 9,
+   "gguf": 9
+  },
+  {
+   "text": "Hyvää huomenta! Mitä kuuluu?",
+   "ok": true,
+   "hf": 9,
+   "gguf": 9
+  },
+  {
+   "text": "Grüß Gott, wie geht's? Straße, Größe, Äpfel.",
+   "ok": true,
+   "hf": 17,
+   "gguf": 17
+  },
+  {
+   "text": "Où est la bibliothèque ? C'est à côté de l'école.",
+   "ok": true,
+   "hf": 16,
+   "gguf": 16
+  },
+  {
+   "text": "Zażółć gęślą jaźń. Dzień dobry!",
+   "ok": true,
+   "hf": 13,
+   "gguf": 13
+  },
+  {
+   "text": "Hei! Hvordan går det? Blåbærsyltetøy.",
+   "ok": true,
+   "hf": 16,
+   "gguf": 16
+  },
+  {
+   "text": "Καλημέρα, τι κάνεις;",
+   "ok": true,
+   "hf": 9,
+   "gguf": 9
+  },
+  {
+   "text": "Добрий день! Як справи?",
+   "ok": true,
+   "hf": 7,
+   "gguf": 7
+  },
+  {
+   "text": "Bună ziua, ce mai faci?",
+   "ok": true,
+   "hf": 8,
+   "gguf": 8
+  },
+  {
+   "text": "def f(x):\n    return x  *  2\n\n\n\tif   x:\n\t\tpass",
+   "ok": true,
+   "hf": 25,
+   "gguf": 25
+  },
+  {
+   "text": "a  b   c    d     e      f       g        h",
+   "ok": true,
+   "hf": 15,
+   "gguf": 15
+  },
+  {
+   "text": "   leading spaces and trailing   ",
+   "ok": true,
+   "hf": 7,
+   "gguf": 7
+  },
+  {
+   "text": "1234567890 3.14159 1e-9 0x1F",
+   "ok": true,
+   "hf": 29,
+   "gguf": 29
+  },
+  {
+   "text": "emoji 🙂🚀 and CJK 中文 日本語",
+   "ok": true,
+   "hf": 14,
+   "gguf": 14
+  },
+  {
+   "text": "<|im_start|>user\nHei!<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nHallo",
+   "ok": true,
+   "hf": 26,
+   "gguf": 26
+  },
+  {
+   "text": "<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"city\": \"Oslo\"}}\n</tool_call>",
+   "ok": true,
+   "hf": 36,
+   "gguf": 36
+  },
+  {
+   "text": "---\nlicense: apache-2.0\nlanguage:\n- en\n- de\n- es\n- fr\n- it\n- pt\n- pl\n- nl\n- tr\n- sv\n- cs\n- el\n- hu\n- ro\n- fi\n- uk\n- sl\n- sk\n- da\n- lt\n- lv\n- et\n- bg\n- 'no'\n- ca\n- hr\n- ga\n- mt\n- gl\n- zh\n- ru\n- ko\n- ja",
+   "ok": true,
+   "hf": 275,
+   "gguf": 275
+  },
+  {
+   "text": "# Model Card for EuroLLM-9B-Instruct-2512",
+   "ok": true,
+   "hf": 18,
+   "gguf": 18
+  },
+  {
+   "text": "This is the model card for EuroLLM-9B-Instruct-2512, an improved version of [utter-project/EuroLLM-9B-Instruct](https://huggingface.co/utter-project/EuroLLM-9B-Instruct).\nIn comparison with the previo",
+   "ok": true,
+   "hf": 136,
+   "gguf": 136
+  },
+  {
+   "text": "- **Developed by:** Instituto Superior Técnico - University of Lisbon, Instituto de Telecomunicações, University of Edinburgh, Aveni, Unbabel, University of Paris-Saclay, Artefact Research Center, Uni",
+   "ok": true,
+   "hf": 202,
+   "gguf": 202
+  },
+  {
+   "text": "[<img src=\"https://raw.githubusercontent.com/axolotl-ai-cloud/axolotl/main/image/axolotl-badge-web.png\" alt=\"Built with Axolotl\" width=\"200\" height=\"32\"/>](https://github.com/axolotl-ai-cloud/axolotl)",
+   "ok": true,
+   "hf": 106,
+   "gguf": 106
+  },
+  {
+   "text": "axolotl version: `0.12.2`\n```yaml\nauto_resume_from_checkpoints: true\nuse_tensorboard: true",
+   "ok": true,
+   "hf": 39,
+   "gguf": 39
+  },
+  {
+   "text": "base_model: utter-project/EuroLLM-9B-2512\nmodel_type: AutoModelForCausalLM\ntokenizer_type: AutoTokenizer",
+   "ok": true,
+   "hf": 41,
+   "gguf": 41
+  },
+  {
+   "text": "load_in_8bit: false\nload_in_4bit: false\nstrict: false",
+   "ok": true,
+   "hf": 22,
+   "gguf": 22
+  },
+  {
+   "text": "dataset_processes: 64\ndatasets:\n  - path: utter-project/EuroBlocks-SFT-2512\n    type: chat_template\n    split: train\n    conversation: chatml\n    field_messages: conversations\n    message_field_role: ",
+   "ok": true,
+   "hf": 103,
+   "gguf": 103
+  },
+  {
+   "text": "\nchat_template_jinja: \"{% for message in messages %}{% if message['role'] == 'assistant' %}{% set role = 'assistant' %}{% else %}{% set role = message['role'] %}{% endif %}<|im_start|>{{ role }}\\n{{ m",
+   "ok": true,
+   "hf": 127,
+   "gguf": 127
+  },
+  {
+   "text": "sequence_len: 32768\nsample_packing: true\npad_to_sequence_len: true",
+   "ok": true,
+   "hf": 28,
+   "gguf": 28
+  },
+  {
+   "text": "# sequence_parallel_degree: 4\n# heads_k_stride: 1\n# ring_attn_func:",
+   "ok": true,
+   "hf": 30,
+   "gguf": 30
+  },
+  {
+   "text": "plugins:\n  - axolotl.integrations.liger.LigerPlugin\nliger_rope: true\nliger_rms_norm: true\nliger_glu_activation: true\nliger_layer_norm: true\nliger_fused_linear_cross_entropy: true",
+   "ok": true,
+   "hf": 72,
+   "gguf": 72
+  },
+  {
+   "text": "# N_GPUS * GRAD_ACC_STEPS * MICRO_BATCH_SIZE * SEQ_LEN = tokens/step ->\n# Assuming 32 gpus (32 * 2 * 2 * 32k = 4 096 000 tokens/step)\ngradient_accumulation_steps: 2\nmicro_batch_size: 2",
+   "ok": true,
+   "hf": 94,
+   "gguf": 94
+  },
+  {
+   "text": "eval_batch_size: 1\nnum_epochs: 5\noptimizer: adamw_torch\nlr_scheduler: cosine\nlearning_rate: 1e-5",
+   "ok": true,
+   "hf": 47,
+   "gguf": 47
+  },
+  {
+   "text": "train_on_inputs: false\ngroup_by_length: false\nbf16: true\nfp16: false\ntf32: false",
+   "ok": true,
+   "hf": 36,
+   "gguf": 36
+  },
+  {
+   "text": "gradient_checkpointing: true\nlogging_steps: 1\nflash_attention: true\nflash_attn_cross_entropy: false\nflash_attn_rms_norm: false\nflash_attn_fuse_qkv: false\nflash_attn_fuse_mlp: false",
+   "ok": true,
+   "hf": 76,
+   "gguf": 76
+  },
+  {
+   "text": "warmup_steps: 125\neval_sample_packing: False\nsave_steps: 500\nsave_total_limit: 2\ndeepspeed: deepspeed_configs/zero3_bf16.json\nweight_decay: 0.01",
+   "ok": true,
+   "hf": 67,
+   "gguf": 67
+  },
+  {
+   "text": "special_tokens:\n  eos_token: \"<|im_end|>\"",
+   "ok": true,
+   "hf": 16,
+   "gguf": 16
+  },
+  {
+   "text": "```\n</details><br>",
+   "ok": true,
+   "hf": 8,
+   "gguf": 8
+  },
+  {
+   "text": "## Run the model\n    \n    from transformers import AutoModelForCausalLM, AutoTokenizer\n    \n    model_id = \"utter-project/EuroLLM-9B-Instruct-2512\"\n    tokenizer = AutoTokenizer.from_pretrained(model_",
+   "ok": true,
+   "hf": 91,
+   "gguf": 91
+  },
+  {
+   "text": "    messages = [\n        {\n            \"role\": \"system\",\n            \"content\": \"You are EuroLLM --- an AI assistant specialized in European languages that provides safe, educational and helpful answe",
+   "ok": true,
+   "hf": 81,
+   "gguf": 81
+  },
+  {
+   "text": "    inputs = tokenizer.apply_chat_template(messages, tokenize=True, add_generation_prompt=True, return_tensors=\"pt\")\n    outputs = model.generate(inputs, max_new_tokens=1024)\n    print(tokenizer.decod",
+   "ok": true,
+   "hf": 89,
+   "gguf": 89
+  },
+  {
+   "text": "## Bias, Risks, and Limitations",
+   "ok": true,
+   "hf": 11,
+   "gguf": 11
+  },
+  {
+   "text": "EuroLLM-9B has not been aligned to human preferences, so the model may generate problematic outputs (e.g., hallucinations, harmful content, or false statements).",
+   "ok": true,
+   "hf": 35,
+   "gguf": 35
+  },
+  {
+   "text": "## Citation\nIf you use our work, please cite:\n```\n@misc{ramos2026eurollm22btechnicalreport,\n      title={EuroLLM-22B: Technical Report}, \n      author={Miguel Moura Ramos and Duarte M. Alves and Hippo",
+   "ok": true,
+   "hf": 227,
+   "gguf": 227
+  },
+  {
+   "text": "{% for message in messages %}{% if message['role'] == 'assistant' %}{% set role = 'assistant' %}{% else %}{% set role = message['role'] %}{% endif %}<|im_start|>{{ role }}\n{{ message['content'] | trim",
+   "ok": true,
+   "hf": 96,
+   "gguf": 96
+  }
+ ]
+}

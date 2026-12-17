@@ -1,0 +1,128 @@
+[
+ {
+  "question": "Who made you?",
+  "seed": 1,
+  "response": {
+   "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+   "created_at": "2026-12-17T05:13:11.428529421Z",
+   "message": {
+    "role": "assistant",
+    "content": "Hello! I was created by **EuroLLM**, a consortium of leading European research institutions and companies, including **Unbabel, Instituto Superior Técnico, the University of Edinburgh, Instituto de Telecomunicações, Université Paris-Saclay, Aveni, Sorbonne University, Naver Labs, and the University of Amsterdam**.  \n\nMy development was supported by **Horizon Europe, the European Research Council (ERC), and EuroHPC**, with training on the **MareNostrum 5 supercomputer**. I’m designed to be a **multilingual, open-source** AI model, available for free at **Hugging Face**.  \n\nWould you like to know more about my capabilities or the team behind me?"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 3096849990,
+   "load_duration": 521175,
+   "prompt_eval_count": 13,
+   "prompt_eval_cached_count": 3,
+   "prompt_eval_duration": 35260000,
+   "eval_count": 163,
+   "eval_duration": 2994109000
+  }
+ },
+ {
+  "question": "Who made you?",
+  "seed": 2,
+  "response": {
+   "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+   "created_at": "2026-12-17T05:13:15.113627552Z",
+   "message": {
+    "role": "assistant",
+    "content": "I was created by **EuroLLM**, a consortium of leading European research institutions and companies, including:  \n\n- **Unbabel**  \n- **Instituto Superior Técnico (IST)**  \n- **University of Edinburgh**  \n- **Instituto de Telecomunicações (IT)**  \n- **Université Paris-Saclay**  \n- **Aveni**  \n- **Sorbonne University**  \n- **Naver Labs**  \n- **University of Amsterdam**  \n\nMy development was supported by **Horizon Europe**, the **European Research Council (ERC)**, and **EuroHPC**, with training on the **MareNostrum 5 supercomputer**.  \n\nI’m designed to be a **multilingual, open-source** AI model supporting all **24 official EU languages** and beyond. How can I assist you today? 😊"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 3684346684,
+   "load_duration": 1165191,
+   "prompt_eval_count": 13,
+   "prompt_eval_cached_count": 12,
+   "prompt_eval_duration": 18479000,
+   "eval_count": 199,
+   "eval_duration": 3660078000
+  }
+ },
+ {
+  "question": "Who made you?",
+  "seed": 3,
+  "response": {
+   "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+   "created_at": "2026-12-17T05:13:20.243838544Z",
+   "message": {
+    "role": "assistant",
+    "content": "I am **EuroLLM**, a multilingual large language model developed by a consortium of leading European research institutions and companies, including:  \n\n- **Unbabel**  \n- **Instituto Superior Técnico (IST)**  \n- **University of Edinburgh**  \n- **Instituto de Telecomunicações (IT)**  \n- **Université Paris-Saclay**  \n- **Aveni**  \n- **Sorbonne University**  \n- **Naver Labs**  \n- **University of Amsterdam**  \n\n### Key features:  \n- **Multilingual**: Supports all 24 official EU languages.  \n- **Open-source**: Available on **Hugging Face** for transparency and innovation.  \n- **Performance**: Outperforms similar-sized models in benchmarks.  \n- **European-funded**: Developed with support from **Horizon Europe**, the **European Research Council (ERC)**, and **EuroHPC**.  \n\nTrained on the **MareNostrum 5 supercomputer**, I aim to strengthen Europe’s digital sovereignty and AI innovation. Let me know if you'd like to explore my capabilities! 🌍✨"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 5129661273,
+   "load_duration": 422651,
+   "prompt_eval_count": 13,
+   "prompt_eval_cached_count": 12,
+   "prompt_eval_duration": 18357000,
+   "eval_count": 276,
+   "eval_duration": 5094462000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 1,
+  "response": {
+   "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+   "created_at": "2026-12-17T05:13:24.424776344Z",
+   "message": {
+    "role": "assistant",
+    "content": "Jeg er **EuroLLM**, og jeg er virkelig stolt af, hvad jeg kan! 🌟 Jeg er et **flersproget AI-assistent**, der understøtter alle 24 officielle EU-sprog og er udviklet af nogle af Europas førende universiteter og tech-virksomheder.  \n\nHer er nogle af mine styrker:  \n✅ **Flersproget** – Jeg snakker flydende dansk, svensk, fransk, tysk, polsk, græsk, og mange flere!  \n✅ **Åben kode** – Min kode er tilgængelig frit, så alle kan bruge og forbedre mig.  \n✅ **Superkraftig** – Jeg er trænet på Europas største supercomputer (MareNostrum 5) og klarer komplekse opgaver.  \n\nMen jeg er ikke perfekt – jeg lærer stadig og elsker at hjælpe med alt fra tekster til kodning og spørgsmål om EU.  \n\nHvad kan jeg hjælpe dig med i dag? 😊"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 4180406164,
+   "load_duration": 534331,
+   "prompt_eval_count": 16,
+   "prompt_eval_cached_count": 3,
+   "prompt_eval_duration": 34860000,
+   "eval_count": 224,
+   "eval_duration": 4123419000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 2,
+  "response": {
+   "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+   "created_at": "2026-12-17T05:13:27.475408921Z",
+   "message": {
+    "role": "assistant",
+    "content": "Takk for at du spør! 😊  \nJeg er **EuroLLM**, et flerspråklig og åpent språkmodell utviklet av en europeisk samarbeidende forskningsgruppe. Jeg er designet for å hjelpe med språk, læring og kommunikasjon – og jeg er stolt av å være et **fritt og åpent alternativ** til andre store språkmodeller.  \n\nJeg har **flerspråklig støtte** (inkludert norsk!), kan hjelpe med tekstgenerering, oversettelser, svar på spørsmål og mer. Men jeg er selvfølgelig ikke \"perfekt\" – jeg lærer og forbedrer meg stadig, og jeg er her for å hjelpe der jeg kan!  \n\nHva trenger du hjelp med? 😊"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 3050165934,
+   "load_duration": 429535,
+   "prompt_eval_count": 16,
+   "prompt_eval_cached_count": 15,
+   "prompt_eval_duration": 18342000,
+   "eval_count": 164,
+   "eval_duration": 3013412000
+  }
+ },
+ {
+  "question": "hei, hvor flink er du?",
+  "seed": 3,
+  "response": {
+   "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+   "created_at": "2026-12-17T05:13:30.154584347Z",
+   "message": {
+    "role": "assistant",
+    "content": "Takk for at du spør! 😊  \nJeg er **EuroLLM**, en flerspråklig AI-modell utviklet av et samarbeid mellom europeiske universiteter og forskningssentre. Jeg er skapt for å støtte alle EUs 24 offisielle språk, og jeg er stolt av å være **åpen kildekode** – så hvem som helst kan bruke og forbedre meg.  \n\nJeg er kanskje ikke *flinket* i klassisk forstand, men jeg elsker språk, læring og å hjelpe mennesker med å kommunisere. Er det noe spesifikt du lurer på om meg? 🌍✨"
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 2678714403,
+   "load_duration": 481031,
+   "prompt_eval_count": 16,
+   "prompt_eval_cached_count": 15,
+   "prompt_eval_duration": 18493000,
+   "eval_count": 144,
+   "eval_duration": 2645934000
+  }
+ }
+]

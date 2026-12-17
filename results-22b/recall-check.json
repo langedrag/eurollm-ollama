@@ -1,0 +1,86 @@
+[
+ {
+  "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+  "test": "multi-turn",
+  "run": "greedy",
+  "done_reason": "stop",
+  "content": "Your name is Ingrid."
+ },
+ {
+  "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+  "test": "multi-turn",
+  "run": 1,
+  "done_reason": "stop",
+  "content": "It appears there's been a mix-up. My name is **EuroLLM**, not Ingrid. You’re Ingrid, and I’m here to help!  \n\nWould you like to know more about Mars, AI, or something else? 😊"
+ },
+ {
+  "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+  "test": "multi-turn",
+  "run": 2,
+  "done_reason": "stop",
+  "content": "Your name is Ingrid."
+ },
+ {
+  "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+  "test": "multi-turn",
+  "run": 3,
+  "done_reason": "stop",
+  "content": "Your name is Ingrid."
+ },
+ {
+  "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+  "test": "multi-turn",
+  "run": 4,
+  "done_reason": "stop",
+  "content": "You said your name is Ingrid."
+ },
+ {
+  "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+  "test": "multi-turn",
+  "run": 5,
+  "done_reason": "stop",
+  "content": "Your name is **Ingrid**. You mentioned it at the start of our conversation! 😊  \n\nIf you ever forget, just reply with \"My name is Ingrid,\" and I’ll remind you.  \n\nWould you like to learn more about Mars, space exploration, or anything else? I’m here to help!"
+ },
+ {
+  "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+  "test": "system",
+  "run": "greedy",
+  "done_reason": "stop",
+  "content": "4"
+ },
+ {
+  "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+  "test": "system",
+  "run": 1,
+  "done_reason": "stop",
+  "content": "2 + 2 font 4."
+ },
+ {
+  "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+  "test": "system",
+  "run": 2,
+  "done_reason": "stop",
+  "content": "4"
+ },
+ {
+  "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+  "test": "system",
+  "run": 3,
+  "done_reason": "stop",
+  "content": "4"
+ },
+ {
+  "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+  "test": "system",
+  "run": 4,
+  "done_reason": "stop",
+  "content": "2+2 égale 4."
+ },
+ {
+  "model": "eurollm-22b-instruct-2512:22b-q4_K_M",
+  "test": "system",
+  "run": 5,
+  "done_reason": "stop",
+  "content": "4"
+ }
+]
