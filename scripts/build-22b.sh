@@ -1,7 +1,7 @@
 #!/bin/bash
 # Builds the EuroLLM 22B Instruct 2512 GGUFs and Ollama models. CPU only.
 # Run in the work folder (EuroLLM-22B-Instruct-2512/, llama.cpp/ with llama-quantize and llama-tokenize built, venv/):
-#   scripts/build.sh > build.log 2>&1
+#   scripts/build-22b.sh > build.log 2>&1
 # Each step logs one line; a failed check stops the script (set -e).
 set -euo pipefail
 . venv/bin/activate
