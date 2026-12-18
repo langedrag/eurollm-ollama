@@ -225,8 +225,8 @@ __marimo__/
 # Build inputs and outputs (large; see README)
 *.gguf
 *.safetensors
-/hf/
-/hf-22b/
+/EuroLLM-9B-Instruct-2512/
+/EuroLLM-22B-Instruct-2512/
 /llama.cpp/
 /venv/
 /Modelfile.Q4_K_M

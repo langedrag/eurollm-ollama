@@ -1,6 +1,6 @@
 #!/bin/bash
 # Builds the EuroLLM 9B Instruct 2512 GGUFs and Ollama models. CPU only.
-# Run in the work folder (hf/, llama.cpp/ with llama-quantize and llama-tokenize built, venv/):
+# Run in the work folder (EuroLLM-9B-Instruct-2512/, llama.cpp/ with llama-quantize and llama-tokenize built, venv/):
 #   scripts/build.sh > build.log 2>&1
 # Each step logs one line; a failed check stops the script (set -e).
 set -euo pipefail
@@ -8,13 +8,15 @@ set -euo pipefail
 L=llama.cpp
 OUT=eurollm-9b-instruct-2512
 TAG=eurollm-9b-instruct-2512:9b
+HF=EuroLLM-9B-Instruct-2512   # the download folder; the converter names the model after it (general.name)
 log() { echo "$(date -Is) $*"; }
 disk() { g=$(df --output=avail -BG . | tail -1 | tr -dc 0-9); [ "$g" -ge 30 ] || { log "STOP only ${g} GB free"; exit 1; }; log "${g} GB free"; }
 mkdir -p results
 
 log "1 convert bf16"; disk
-python scripts/convert.py $L hf --outtype bf16 --outfile $OUT-bf16.gguf > results/convert.log 2>&1
+python scripts/convert.py $L $HF --outtype bf16 --outfile $OUT-bf16.gguf > results/convert.log 2>&1
 python $L/gguf-py/gguf/scripts/gguf_dump.py --no-tensors $OUT-bf16.gguf > results/gguf-header.txt
+grep -q "general.name = 'EuroLLM 9B Instruct 2512'" results/gguf-header.txt
 grep -q "llama.block_count = 42" results/gguf-header.txt
 grep -q "llama.rope.freq_base = 1000000.0" results/gguf-header.txt
 grep -q "tokenizer.ggml.add_bos_token = False" results/gguf-header.txt
@@ -24,8 +26,8 @@ log "header ok"
 for q in Q4_K_M Q8_0; do
   log "2 quantize $q"; disk
   $L/build/bin/llama-quantize $OUT-bf16.gguf $OUT-$q.gguf $q > results/quantize-$q.log 2>&1
-  python scripts/check_tokenizer.py hf $OUT-$q.gguf $L/build/bin/llama-tokenize results/tokenizer-check-$q.json \
-    hf/README.md hf/chat_template.jinja
+  python scripts/check_tokenizer.py $HF $OUT-$q.gguf $L/build/bin/llama-tokenize results/tokenizer-check-$q.json \
+    $HF/README.md $HF/chat_template.jinja
 done
 sha256sum $OUT-*.gguf > results/sha256.txt
 ls -l $OUT-*.gguf >> results/sha256.txt

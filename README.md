@@ -6,8 +6,9 @@ Técnico, University of Edinburgh, Unbabel, Sorbonne Université and others) wit
 makers publish the weights as safetensors only, no GGUF. This repository converts the official weights, unchanged, into
 the GGUF file format Ollama runs, for each model in two sizes: Q8_0 (closest to the original; 9.7 GB for the 9B, 24.1 GB
 for the 22B) and Q4_K_M (for smaller graphics cards; 5.6 GB and 13.7 GB). It also holds the tests and their results.
-Build it yourself (see Build). The text for their pages on ollama.com is in `ollama-page.md` (9B) and
-`ollama-page-22b.md` (22B).
+Ready to run: [ollama.com/langedrag/eurollm-9b-instruct-2512](https://ollama.com/langedrag/eurollm-9b-instruct-2512) and
+[ollama.com/langedrag/eurollm-22b-instruct-2512](https://ollama.com/langedrag/eurollm-22b-instruct-2512), whose texts
+are in `ollama-page.md` and `ollama-page-22b.md`; or build it yourself (see Build).
 
 Unofficial: not affiliated with or endorsed by the EuroLLM team. Model and scripts are Apache 2.0. Built and tested on
 2026-12-17 on Ubuntu 24.04, an NVIDIA RTX 3090 (24 GB) and Ollama 0.40.11, with flash attention on and the KV cache at
@@ -26,10 +27,10 @@ q8_0 (`OLLAMA_FLASH_ATTENTION=1`, `OLLAMA_KV_CACHE_TYPE=q8_0`; server log: `--fl
   RTX 3090 at a 32768-token context), at 9 tokens per second against 54 for the 22B Q4_K_M, which fits whole.
 
 ```bash
-ollama run eurollm-9b-instruct-2512:9b-q8_0        # after Build: 9.7 GB file, closest to the original
-ollama run eurollm-9b-instruct-2512:9b-q4_K_M      # 5.6 GB file
-ollama run eurollm-22b-instruct-2512:22b-q4_K_M    # 13.7 GB file
-ollama run eurollm-22b-instruct-2512:22b-q8_0      # 24.1 GB file, closest to the original
+ollama run langedrag/eurollm-9b-instruct-2512                  # 9B Q8_0, 9.7 GB file, closest to the original
+ollama run langedrag/eurollm-9b-instruct-2512:9b-q4_K_M        # 9B Q4_K_M, 5.6 GB file
+ollama run langedrag/eurollm-22b-instruct-2512                 # 22B Q4_K_M, 13.7 GB file
+ollama run langedrag/eurollm-22b-instruct-2512:22b-q8_0        # 22B Q8_0, 24.1 GB file, closest to the original
 ```
 
 ## Before you use it
@@ -88,18 +89,18 @@ git clone --depth 1 --branch b13338 https://github.com/ggml-org/llama.cpp
 pip install -r llama.cpp/requirements/requirements-convert_hf_to_gguf.txt cmake==4.3.2 sentencepiece==0.2.0 huggingface_hub
 (cd llama.cpp && cmake -B build -DGGML_CUDA=OFF -DLLAMA_CURL=OFF -DLLAMA_BUILD_TESTS=OFF \
   && cmake --build build --target llama-quantize llama-tokenize -j)
-hf download utter-project/EuroLLM-9B-Instruct-2512 --revision d2f31d12a7f8f1ec41157218f704e300d07984ef --local-dir hf
+hf download utter-project/EuroLLM-9B-Instruct-2512 --revision d2f31d12a7f8f1ec41157218f704e300d07984ef --local-dir EuroLLM-9B-Instruct-2512
 scripts/build.sh      # the 9B; needs a local Ollama on :11434 for the last step
 ```
 
 The 22B, in the same venv and llama.cpp build (about 150 GB of disk at the peak):
 
 ```bash
-hf download utter-project/EuroLLM-22B-Instruct-2512 --revision e689d865bb4ef02485e6f61a2035cbcd79592abe --local-dir hf-22b
+hf download utter-project/EuroLLM-22B-Instruct-2512 --revision e689d865bb4ef02485e6f61a2035cbcd79592abe --local-dir EuroLLM-22B-Instruct-2512
 scripts/build-22b.sh  # results in results-22b/; Modelfile-22b.in
 ```
 
-`build.sh`: bf16 conversion, header checks (42 blocks, 54 in `build-22b.sh`, `rope.freq_base` 1000000, BOS not added, end token id 4),
+`build.sh`: bf16 conversion, header checks (model name, 42 blocks, 54 in `build-22b.sh`, `rope.freq_base` 1000000, BOS not added, end token id 4),
 Q4_K_M and Q8_0 with a tokenizer check each, sha256, then `ollama create` from `Modelfile.in` with this repository's
 `LICENSE` appended. The bf16 file (18 GB, 45 GB for the 22B) is deleted once the two quantizations and the hashes exist. It stops when less
 than 30 GB of disk are free; the peak need is about 60 GB for the 9B.
@@ -107,16 +108,18 @@ than 30 GB of disk are free; the peak need is about 60 GB for the 9B.
 Ollama settings (`Modelfile.in`): stop at `<|im_end|>`, context 32768 tokens (the model's maximum), no sampling values
 or system prompt (the card gives none).
 
-Each model built twice from its script on 2026-12-17: all three files had the same sha256 both times.
+Each model built twice from its script on 2026-12-17 and 2026-12-18: all three files had the same sha256 both times.
+The tests below ran on an earlier build that differed only in its name fields (`general.*`); its tensor data is
+byte-identical to these files'.
 
 | File | sha256 | Bytes |
 |---|---|---|
-| `eurollm-9b-instruct-2512-bf16.gguf` (deleted by the script) | `0da6d0b0573181a772de71157935c28493b8a6cedd2471f8b6bb236beed1f7ed` | 18,308,422,208 |
-| `eurollm-9b-instruct-2512-Q4_K_M.gguf` | `3a1825d717aa7274be2b96150eddb0d8442ae27081070379d3c6b262d7d8b1a0` | 5,582,838,336 |
-| `eurollm-9b-instruct-2512-Q8_0.gguf` | `f9ce318b28c1e330d0b2f0d5f9aebeee0a50c2a0a007c796a57d41d8a9dd46b6` | 9,728,449,088 |
-| `eurollm-22b-instruct-2512-bf16.gguf` (deleted by the script) | `eeaf6f1fa37a6b840226395e35fd5eac54e6df894470a7ae72801e85507e24fd` | 45,279,089,568 |
-| `eurollm-22b-instruct-2512-Q4_K_M.gguf` | `435406b0e2a1f19584569c4e3c7434ccac08c316bf8f1696a2ba81fa44d94211` | 13,658,575,776 |
-| `eurollm-22b-instruct-2512-Q8_0.gguf` | `08c9d64c97465c6626b13a7a9584888974d33c479615b313d57f5dce61127732` | 24,057,222,048 |
+| `eurollm-9b-instruct-2512-bf16.gguf` (deleted by the script) | `ea5f3511f3378552c6792352c8966babfff5ec558c79cae93c74501b7d5a18c9` | 18,308,422,368 |
+| `eurollm-9b-instruct-2512-Q4_K_M.gguf` | `4220df88281c0d0f9fcf315ec3c79a13f07b0671acfebe5beb8255f2f855ad07` | 5,582,838,496 |
+| `eurollm-9b-instruct-2512-Q8_0.gguf` | `3b539b52713e3722c5ed2d5f6739fbc231f116c7ba2d5b1ed88663342664039b` | 9,728,449,248 |
+| `eurollm-22b-instruct-2512-bf16.gguf` (deleted by the script) | `3b30afe6fa2b9fb973bd2de7d8f562d96ea122f8712b9d71b3dad82d4f947b83` | 45,279,089,696 |
+| `eurollm-22b-instruct-2512-Q4_K_M.gguf` | `269d175810a1ec5468487c70a8d2fec33839c2dd28844bdf782e7b835a2cb996` | 13,658,575,904 |
+| `eurollm-22b-instruct-2512-Q8_0.gguf` | `8c27820c0cc2e5e0cb3d4427d110c847974bda4982022aad4487def7c4756967` | 24,057,222,176 |
 
 ## Tests and results
 

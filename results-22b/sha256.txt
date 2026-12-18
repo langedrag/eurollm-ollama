@@ -1,6 +1,6 @@
-eeaf6f1fa37a6b840226395e35fd5eac54e6df894470a7ae72801e85507e24fd  eurollm-22b-instruct-2512-bf16.gguf
-435406b0e2a1f19584569c4e3c7434ccac08c316bf8f1696a2ba81fa44d94211  eurollm-22b-instruct-2512-Q4_K_M.gguf
-08c9d64c97465c6626b13a7a9584888974d33c479615b313d57f5dce61127732  eurollm-22b-instruct-2512-Q8_0.gguf
--rw-rw-r-- 1 claude claude 45279089568 Dec 17 05:50 eurollm-22b-instruct-2512-bf16.gguf
--rw-rw-r-- 1 claude claude 13658575776 Dec 17 05:56 eurollm-22b-instruct-2512-Q4_K_M.gguf
--rw-rw-r-- 1 claude claude 24057222048 Dec 17 06:02 eurollm-22b-instruct-2512-Q8_0.gguf
+3b30afe6fa2b9fb973bd2de7d8f562d96ea122f8712b9d71b3dad82d4f947b83  eurollm-22b-instruct-2512-bf16.gguf
+269d175810a1ec5468487c70a8d2fec33839c2dd28844bdf782e7b835a2cb996  eurollm-22b-instruct-2512-Q4_K_M.gguf
+8c27820c0cc2e5e0cb3d4427d110c847974bda4982022aad4487def7c4756967  eurollm-22b-instruct-2512-Q8_0.gguf
+-rw-rw-r-- 1 claude claude 45279089696 Dec 18 01:04 eurollm-22b-instruct-2512-bf16.gguf
+-rw-rw-r-- 1 claude claude 13658575904 Dec 18 01:10 eurollm-22b-instruct-2512-Q4_K_M.gguf
+-rw-rw-r-- 1 claude claude 24057222176 Dec 18 01:17 eurollm-22b-instruct-2512-Q8_0.gguf
